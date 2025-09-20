@@ -1,0 +1,1082 @@
+[
+  {
+    "text": "什么是布拉维格子？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何区分简单晶格和复式晶格？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "倒格子的定义和物理意义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "面心立方晶格的配位数是多少？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "体心立方结构的致密度如何计算？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶向指数和晶面指数的确定方法有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金刚石结构属于哪种布拉维格子？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "六角密堆积结构的堆积方式是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布里渊区的定义及其在固体物理中的作用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "氯化钠晶体的晶格类型是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "X射线衍射如何用于分析晶体结构？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "劳厄方程和布拉格定律的关系是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "结构因子的计算公式是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "原子散射因子的物理意义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么简单立方晶格的(111)面没有衍射峰？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶体的宏观对称性包括哪些基本操作？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "点群和空间群的区别是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "平移对称性对晶体性质有什么影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶格振动的简正模式指什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "一维单原子链的色散关系如何推导？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "格波的群速度和相速度有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "三维晶格的声子色散关系有多少支？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "光学支和声学支格波的区别是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "德拜模型和爱因斯坦模型在处理晶格热容时有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子的定义及其统计分布遵循什么规律？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶格振动如何导致晶体的热膨胀？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是声子的有效质量？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带理论的基本假设是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "近自由电子近似的适用条件是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "紧束缚近似中电子波函数如何表示？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布里渊区边界处电子能量出现禁带的原因是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面的定义及其在金属导电中的作用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "有效质量张量的物理意义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "半导体的本征载流子浓度如何计算？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "n型半导体和p型半导体的区别是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米能级随温度变化的规律是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属、半导体和绝缘体的能带结构有何差异？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子的费米统计和玻色统计有什么区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是霍尔效应？如何用能带理论解释？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电导率的德鲁德模型假设是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子-声子相互作用对电阻有什么影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "超导现象的零电阻特性如何用BCS理论解释？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "迈斯纳效应的物理本质是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "超导体的临界磁场和临界温度有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是库珀对？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "铁磁性材料的自发磁化起源是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "海森堡模型如何描述磁有序系统？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "顺磁性和抗磁性的微观机制有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "交换积分的正负对磁有序有什么影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "磁畴的形成原因是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶体中电子的自旋轨道耦合效应是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是拓扑绝缘体？其能带结构有何特点？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "二维电子气的量子霍尔效应现象是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "石墨烯的能带结构有什么特殊性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是狄拉克点？在石墨烯中有何意义？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "碳纳米管的电学性质与其手性有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "量子点中的电子能级如何量子化？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是激子？其在半导体中的作用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "光吸收过程中电子如何在能带间跃迁？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "半导体发光二极管的工作原理基于什么物理过程？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米能级钉扎效应是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属-半导体接触的肖特基势垒如何形成？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "异质结的能带偏移如何确定？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶格缺陷对半导体电导率有什么影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "空位和间隙原子属于哪种类型的缺陷？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "位错的柏氏矢量如何确定？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是点缺陷的扩散系数？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶体生长的主要方式有哪些？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "外延生长技术的基本原理是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "准晶体与晶体的主要区别是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "非晶态固体的结构特点是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是声子的热导？如何计算晶格热导？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子热导和晶格热导的相对贡献在金属和绝缘体中有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "维德曼-夫兰兹定律的内容是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子之间的相互作用如何导致热阻？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的自由电子模型中，电子的态密度函数如何表示？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "二维晶格的第一布里渊区形状有哪些常见类型？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "氯化钠结构的马德隆常数是多少？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "离子晶体的结合能主要来源于什么相互作用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "共价晶体中原子间的结合力是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "范德瓦尔斯力在分子晶体中的作用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属键的特点是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用能带理论解释金属的延展性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "半导体的禁带宽度随温度如何变化？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是杂质能级？施主和受主能级在能带中的位置有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "载流子的迁移率与哪些因素有关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "非平衡载流子的复合机制有哪些？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "光生伏特效应的原理是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是量子隧穿效应？在隧道二极管中有何应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "超晶格的能带结构有什么特点？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是声子晶体？其主要应用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "铁电体的自发极化是如何产生的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "压电效应的微观机制是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "热释电效应与哪些晶体对称性有关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "磁电阻效应的定义是什么？巨磁电阻与普通磁电阻有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "没懂晶格缺陷的类型",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不明白光合作用的具体过程",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对牛顿第三定律的理解有疑问",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不太清楚化学键的分类",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没搞懂细胞呼吸的阶段划分",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不理解相对论中的时间膨胀",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对焓变的计算方法有困惑",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没明白有丝分裂的各个时期特征",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不清楚电磁感应的原理",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对基因重组的概念有点模糊",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不太懂熵增定律的实际应用",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没搞懂有机化学中的同分异构体",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不理解动量守恒的条件",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对酶的催化机制有疑问",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不清楚天体运动中的开普勒定律",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没明白化学键能与反应热的关系",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不理解生物进化中的自然选择学说",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对光的波粒二象性概念模糊",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不太懂溶液的渗透压原理",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没搞懂电路中的基尔霍夫定律",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不明白DNA复制的过程",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对热力学第二定律的表述有疑问",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不清楚原子结构中的电子排布规则",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没懂植物激素的作用机制",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不理解波动光学中的干涉现象",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对氧化还原反应的判断方法困惑",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不太清楚神经冲动的传导过程",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没搞懂量子力学中的不确定性原理",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不明白化学平衡移动的影响因素",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对生态系统的能量流动概念模糊",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不清楚机械波的传播特性",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没懂遗传定律中的自由组合规律",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不理解理想气体状态方程的应用",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对蛋白质的结构层次有疑问",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不太懂狭义相对论的基本假设",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没搞懂沉淀溶解平衡的计算",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不明白免疫调节的过程",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对天体演化的阶段划分有困惑",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不清楚半导体材料的导电原理",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没懂光合作用中光反应和暗反应的区别",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不理解楞次定律的判断方法",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对有机反应中的加成反应机理模糊",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不太清楚种群数量变化的模型",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没搞懂热力学第一定律的表达式",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不明白化学键的键长与键能的关系",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "对基因表达的调控过程有疑问",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不清楚光的折射定律的应用",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没懂酶活性的影响因素",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不理解圆周运动中的向心力来源",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "继续讲半导体的能带结构",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着说量子力学的基本原理",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续解释机器学习中的梯度下降",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续分析二战的主要战役",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着介绍光合作用的过程",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续说明微积分的极限概念",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解中国古代史的唐宋时期",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着谈相对论中的时间膨胀",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续阐述市场经济的运行机制",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续分析莎士比亚的《哈姆雷特》",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着讲细胞呼吸的三个阶段",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续解释计算机网络的TCP/IP协议",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续介绍文艺复兴时期的艺术特点",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着说明化学平衡的勒夏特列原理",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解数据结构中的二叉树",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续分析法国大革命的历史影响",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着谈遗传定律中的自由组合定律",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续阐述哲学中的存在主义思想",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续说明热力学第二定律的内容",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解金融市场的基本面分析",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着介绍Python中的装饰器用法",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续分析《红楼梦》的主要人物关系",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着说地理中的板块构造理论",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续解释心理学中的认知失调理论",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解机械工程的材料力学基础",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着介绍古希腊神话的十二主神",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续分析经济学中的供需关系模型",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着说明物理学中的电磁感应现象",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续阐述艺术史中的印象派特点",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解数据库的索引优化方法",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着谈中国近代史的洋务运动",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续解释生物学中的DNA复制过程",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续分析数学中的线性代数应用",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着介绍天文学中的黑洞形成原理",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解市场营销的4P理论",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着说语言学中的生成语法理论",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续分析《战争与和平》的主题思想",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着说明有机化学中的取代反应",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续阐述社会学中的社会分层理论",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解人工智能的神经网络结构",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着介绍世界历史中的工业革命进程",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续分析心理学中的马斯洛需求层次",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着说明物理学中的光电效应实验",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解会计学的复式记账原理",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着谈文化研究中的后现代主义思潮",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续解释生态学中的食物链结构",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续分析数学中的微积分应用案例",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着介绍建筑学中的哥特式风格特点",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解统计学中的假设检验步骤",
+    "intent": "continue_request"
+  },
+  {
+    "text": "推荐一部纪录片",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天天气怎么样",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么做番茄炒蛋",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "最近有什么好看的电影",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何提高睡眠质量",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "北京到上海的高铁时刻表",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本悬疑小说",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "手机内存不足怎么办",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "奥运会什么时候开始",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么练英语口语",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "附近有哪些好吃的火锅",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一首放松的音乐",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "股票今天走势如何",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何在家锻炼腹肌",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天会下雨吗",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一部喜剧电影",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "电脑蓝屏怎么办",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "去杭州旅游攻略",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么学骑自行车",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "最近流行的歌曲",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "冰箱不制冷原因",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一款平价口红",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "世界杯冠军是谁",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何缓解颈椎疼痛",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "上海迪士尼门票价格",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一部科幻小说",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "微波炉怎么用",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "周末去哪里玩合适",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么瘦大腿",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "最新的电视剧有哪些",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "洗衣机不脱水怎么办",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一家北京烤鸭店",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "考研英语怎么复习",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天星期几",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一首英文歌",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "空调不制冷怎么办",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "日本自由行攻略",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么画简笔画",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "NBA季后赛赛程",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一款性价比高的手机",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何煮奶茶",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天的气温多少度",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一部历史纪录片",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "笔记本电脑推荐",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么提高专注力",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "五一假期去哪里旅游",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "最近上映的电影有哪些",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "电饭煲怎么用",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本心理学书籍",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何申请信用卡",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "附近的咖啡店地址",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一首粤语歌",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "汽车保养周期",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么学习Python",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "端午节是哪一天",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一款防晒霜",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "打印机无法连接怎么办",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "三亚旅游最佳时间",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何做提拉米苏",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一部动画电影",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "社保怎么查询",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么缓解压力",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "附近的健身房推荐",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本科幻小说",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "电动车充电注意事项",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么学日语五十音",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "春节联欢晚会节目单",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一款游戏",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "电视机黑屏怎么办",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "桂林旅游攻略",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何做手冲咖啡",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一首古风歌曲",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "公积金怎么提取",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么练马甲线",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "最近的演唱会信息",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一款平板电脑",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "烤箱做蛋糕的步骤",
+    "intent": "out_of_scope"
+  }
+]

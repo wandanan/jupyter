@@ -1,0 +1,7065 @@
+[
+  {
+    "text": "什么是费米-狄拉克统计？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的自由电子论有哪些局限性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是超导现象？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是磁有序和反铁磁性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是布里渊区？它有什么作用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述金属导电性的能带理论解释。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是杨-巴克斯特方程？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "X射线衍射在固体物理中的应用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "超导体的迈斯纳效应指的是什么现象？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "德拜温度与固体比热容的关系是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性为何与电子气模型相关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是固体的弹性模量？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面在固体物理中的意义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性与自由电子气模型有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是导体、半导体和绝缘体的能带结构差异？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子在晶体中的有效质量与哪些因素有关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格定律的公式是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是电子能带结构？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是佩尔斯不稳定性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子的色散关系如何描述？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是布洛赫定理？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是固体的德拜模型？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格衍射实验在固体物理中有何应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子在晶体中的运动遵循什么方程？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是电荷密度波？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米-狄拉克分布函数的表达式是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是布里渊区？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性为何与费米面有关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是霍尔效应？其原理是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是高温超导体？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "X射线衍射在固体结构分析中的作用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布里渊区在固体物理中有何作用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性为什么比绝缘体好？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是托马斯-费米模型？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶格常数？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是杨-特勒效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "莫特绝缘体的成因是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是X射线衍射的劳厄方程？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是声子的色散关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "中子散射在固体物理研究中的作用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性为何由自由电子决定？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带理论如何解释绝缘体？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是金属-绝缘体转变？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫波函数的形式是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶格振动？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是布里渊区？它有何作用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子态密度的概念是什么？它如何反映固体的电子性质？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属-绝缘体转变的驱动因素可能有哪些？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是霍尔效应？它如何测量载流子浓度？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "固体的弹性模量与原子间相互作用有何关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是德拜温度？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是费米能级？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是费米面嵌套？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是倒格子？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属和绝缘体的能带结构有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理的核心内容是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶格振动对固体比热容有何影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶体缺陷对材料性能有什么影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是高温超导体？其特点是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属-绝缘体转变的驱动因素有哪些？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面的概念是如何定义的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶格振动的德拜模型？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "X射线衍射在固体结构分析中的原理是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "固体中电子的有效质量与惯性质量有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶体的缺陷？主要类型有哪些？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带重叠可能导致什么物理现象？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是约瑟夫森效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述金属的电导率与电子平均自由程的关系。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子的定义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面的定义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶体的对称性？有哪些基本的点群？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是金属的自由电子理论？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是金属的电子逸出功？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是莫特绝缘体？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "德拜温度的物理意义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "中子散射在研究固体结构中的应用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子的能量和动量是如何描述的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是声子色散关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是光电效应在固体中的应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子对固体比热的贡献如何计算？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是超导体的迈斯纳效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "紧束缚近似的基本思想是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么金刚石是绝缘体而石墨是导体？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "中子散射在研究固体声子中的应用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是布拉格衍射？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "X射线衍射在固体物理中的应用有哪些？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "X射线衍射在固体结构分析中的应用原理是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是超导现象？其基本特征有哪些？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理的物理意义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是费米能级？它在金属和半导体中的位置有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是半导体的PN结？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属导电性的自由电子理论基于哪些假设？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶格振动对固体比热有何影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是居里温度？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是维格纳晶体？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "德拜模型如何描述晶格振动的热容？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是激子？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布里渊区的概念是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带结构中的价带和导带有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是拓扑绝缘体？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶体的结合能是如何计算的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属导电性的自由电子理论基础是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶体缺陷？有哪些主要类型？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是Wigner-Seitz原胞？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "霍尔效应如何用于测量载流子浓度？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带重叠会导致什么现象？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子在周期性晶格中的运动遵循什么规律？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶体的对称性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子对固体热传导有何影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是磁有序？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶格振动的色散关系指什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是电子态密度？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶体的结构相变？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "德拜温度与固体比热容有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性与能带结构有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带理论中，价带和导带的区别是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带的概念如何帮助理解半导体？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带理论中的有效质量概念是如何引入的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶体缺陷？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是费米能级？它在固体物理中的作用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是绝缘体的禁带宽度？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子自旋与轨道耦合对固体性质有何影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "莫特绝缘体是如何形成的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面在固体物理中有何意义？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是电子关联效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格定律的数学表达式是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "X射线衍射实验如何确定晶体结构？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶格振动的模式密度？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是肖特基缺陷？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "超导体的迈斯纳效应是指什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是德鲁德模型？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子态密度的物理意义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是声表面波？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是电子-声子相互作用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布里渊区的定义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是高温超导？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶体缺陷有哪些主要类型？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是超晶格？它与普通晶体有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是费米面？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属为什么具有良好的导电性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是霍耳效应？其原理是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子散射对金属电导率有何影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性为何与电子气模型有关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶格振动如何导致热膨胀？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是紧束缚近似？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是自旋密度波？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶格缺陷？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是声子谱？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请问声子是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么说晶体的能带是由原子能级分裂而来的？有点混乱。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "德拜模型和爱因斯坦模型的区别，我好像记混了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在晶体中的有效质量和自由电子的不一样，这里没搞清楚。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在晶体中的运动为什么和自由电子不一样？完全搞不懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个晶格振动谱的计算方法太复杂了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶格振动对电子的散射作用没搞明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面嵌套的概念，完全没听过，也不知道是什么意思。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫波函数的物理意义太抽象了，理解不了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面的拓扑结构到底是什么意思？完全懵了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "态密度的物理意义是什么？感觉很模糊。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面的形状到底怎么确定的？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个费米面拓扑学的内容好复杂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属、半导体和绝缘体的导电性差异，原理没明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个紧束缚近似模型的适用条件和结果，没搞懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个能带图的物理意义没看明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面的形状还是没搞明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个电子态密度的计算方法，看了半天还是没明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子谱的测量方法，我完全没概念。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个电子-声子相互作用的概念太抽象了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶格振动这部分有点抽象。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面的形状为什么和布里渊区有关？我还是没搞明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子的自旋轨道耦合效应完全没听懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶体结构中的配位数和致密度的关系没搞清楚。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒格子和正格子的关系搞不清楚。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个电子态密度的计算方法太复杂了，不明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "德拜模型和爱因斯坦模型的区别到底是什么？有点混淆了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "德拜模型里的声子谱是怎么推导出来的？完全没头绪。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在周期性势场中的运动为什么会形成能带？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在晶体中的平均自由程为什么和温度有关？这块儿没理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子的概念太抽象了，没理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面的嵌套效应是什么意思？完全不懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面嵌套是个什么概念，完全没听过。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子的概念太抽象，理解不了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在周期性势场中的运动和自由电子不一样，这点没理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个紧束缚近似的公式推导过程没跟上。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子的概念太抽象了，完全不理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个赝势的概念太陌生了，理解起来很困难。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个布洛赫波函数的表达式怎么来的？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个紧束缚近似模型的物理图像不清楚。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒易点阵和正点阵的关系，感觉怎么都理不清。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面的形状到底是怎么确定的？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在晶体中的有效质量公式推导不明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒格子和正格子的关系怎么也想不通。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒格子的定义总是记混，理解不了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "高温超导体的机制到底是什么？不理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "我没懂能带是什么。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "德拜温度的定义和物理意义，感觉没讲清楚。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "我不明白为什么电子会形成能带结构。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫定理的推导过程没看明白，有点绕",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "德拜模型和爱因斯坦模型的区别没理解透彻。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶体结构中的滑移面和滑移方向，我好像没搞清楚区别。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "为什么费米面的嵌套会导致金属的不稳定性？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫波函数的物理意义到底是什么？感觉很抽象。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个费米面的拓扑结构完全看不懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个紧束缚近似的推导过程看了好几遍还是没懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属和半导体的导电性差异是因为什么？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个态密度随能量的变化关系看不懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个X射线衍射峰的位置和强度规律搞不清楚。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个电子态密度的计算方法看不懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "能带中的禁带是怎么形成的？完全没思路。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布里渊区的划分规则太复杂了，脑子转不过来。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "有点糊涂了，重新讲一遍。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布拉格反射公式的推导过程，步骤太多记不住也不懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子的概念太模糊了，感觉和粒子不一样。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布拉格反射的条件记不住，也理解不了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属的导电性和能带结构有什么关系？这块儿没明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫定理的证明过程，每一步都看不太懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面的形状到底怎么确定的？我好像没搞明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个金属的 Fermi surface 图像太复杂，看不太懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子的散射机制对热导的影响，没搞明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在周期性势场中的运动方程，推导过程没跟上。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶格振动导致的热膨胀现象，这个原理有点模糊。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个电子共有化运动的概念，理解起来有点费劲。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面的嵌套效应是什么意思？听着就糊涂了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在周期性势场中的运动方程，解不出来也理解不了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子共有化运动的原理有点难，感觉很抽象。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布拉格公式的推导过程没看明白，有点懵。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布拉格反射和X射线衍射的关系，有点搞不懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "冯·诺依曼边界条件为什么要那样设定？我没搞懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒易点阵和正点阵的关系还是理不清。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "我还是没明白电子在晶体中的运动规律。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个高温超导的机理现在还没搞明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶格结构对电子输运有什么影响？有点懵。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个概念有点难理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子的概念太模糊了，听着像粒子又不是粒子。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在晶体中的运动规律还是没搞明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面到底是什么啊？我感觉还是很模糊",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布里渊区的画法总是记不住，也不理解为什么是这样。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个费米面的拓扑结构分析，我完全跟不上思路",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "我对金属的自由电子气模型理解不深。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒格子的定义感觉很抽象，不好理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫定理的推导过程太复杂了，没跟上。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "我搞不懂为什么电子会有公有化运动。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子散射对电导率的影响这部分，我好像没听明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子能带结构里的禁带是怎么形成的？没看明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫定理里的周期边界条件是什么意思，有点模糊。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子散射对晶体导热的影响，这个机制没搞明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个费米能级的计算方法，步骤太多，有点理不清。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属和绝缘体的导电性差异，用能带理论解释的部分没理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶体场分裂的概念有点绕，不明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶体的对称性和空间群，这个内容太复杂了，完全糊涂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属和绝缘体的区别用能带理论解释还是模糊。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属导电性的能带理论解释，我还是不太明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒格子的定义太绕了，记不住也理解不了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米能级的物理意义，感觉讲了半天还是没明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "铁磁性的微观机制到底是什么，听得云里雾里。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个电子态密度的计算方法完全没听明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶体场理论和能带理论的关系没理清。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子散射对热导的影响，这部分内容太抽象了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "我不太明白为什么电子在晶体中会形成能带而不是孤立能级。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫波函数的物理意义到底是什么？完全没get到。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子散射机制这部分好抽象，听不明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属的导电性用能带理论解释，还是有点模糊。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面嵌套是怎么回事？完全没听懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在晶体中的运动方程推导不明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶格结构的对称性分析有点混乱。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面的形状怎么确定啊？还是没搞明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "我对费米面嵌套这个概念完全没印象。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布里渊区是怎么划分出来的？步骤完全没看懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个声子谱的物理意义是什么，完全没概念。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫波函数的物理意义是什么，没搞懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫定理里的周期势场具体是怎么作用的？有点模糊。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个费米面拓扑结构的变化和物理性质的关系不理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子有效质量的定义为什么要那样引入？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "能带的杂化效应没搞清楚。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子谱的测量方法太专业，听不懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个紧束缚近似模型的假设条件没吃透。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米能级的位置对金属导电性有什么影响，没学懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子散射对电导率的影响，这部分没听懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫波函数的物理意义没理解透彻。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米能级的物理意义我还是没弄清楚。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面到底怎么确定啊，完全没头绪。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "莫特绝缘体的形成机制是什么？没搞懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "为什么晶格振动会导致比热容有温度依赖？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子散射机制这部分，感觉抽象得很，理解不了",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子的概念太抽象了，不知道怎么和实际现象联系起来。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫定理的推导过程太复杂，看不太懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶体缺陷对材料性能的影响，原理没理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属和绝缘体的能带结构区别，这里没看明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子共有化运动是什么意思啊？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个声子色散关系图怎么分析啊？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在周期势场中的运动规律，我还是没完全搞懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在晶体中的有效质量，为什么和自由电子质量不同？不明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫定理的推导过程看不太明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属的导电性用能带理论解释不太懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "我还是没明白布洛赫定理的意义。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面嵌套效应是什么，完全没听过。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子关联效应在强关联体系中的作用，有点晕。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫定理的推导过程太复杂了，完全没跟上。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "我没搞懂声子和电子之间的相互作用。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个部分我还想听更多。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再深入讲讲费米面的性质。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请继续讲下去。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念讲完了吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再补充一些细节。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续刚才的话题。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续刚才的话题，我很感兴趣。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来该讲什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲这个。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请接着讲这个问题。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个理论后面还有什么应用吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我想知道更多关于能带结构的内容。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来要讲什么内容？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续刚才的讨论吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "下一个话题是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我想听更多关于这个的。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能接着讲下一部分内容吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来讲什么内容？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续这个话题。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能再举个例子说明吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "那接下来讲什么呢？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能多讲一点吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念很重要，再详细点。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "还有相关的内容吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能多举几个这样的例子吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再深入讲讲吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "下一个知识点是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个话题还没说完吧？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个理论的后续发展是怎样的？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再讲一个相关的例子吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念很有意思，继续讲。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个很有意思，继续。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着说布里渊区的概念。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请继续解释声子的概念。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解下一部分。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分讲完了吗？还有其他的吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "还有其他方面的内容吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续刚才的话题吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲下一个例子。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续解释一下这个现象。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "后面还有更多知识点吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念的具体细节是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个话题我很想知道更多。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "然后继续讲下一个实验吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能继续讲下去吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分讲完了吗？我还想再听一些。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "还有其他相关的知识吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个我还没完全明白，再讲细点。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "然后呢？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续解释这个原理。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个知识点的后续发展是怎样的？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分还没讲完吧？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "还能再讲些例子吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请继续讲拓扑绝缘体的表面态。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再讲一个相关的知识点吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分还想了解更多。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "还有吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能多讲一点关于这个理论的应用吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我想听听更多关于能带结构的内容。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再讲一点这个现象的本质。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲解下一个主题。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再深入探讨一下这个问题。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能再深入讲讲这个现象吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我想了解更多关于费米面嵌套的知识。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续刚才的解释。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分很有意思，继续吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个话题还没结束吧？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念在实际中有什么体现？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续探讨这个问题。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "后面的内容请继续。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我还想知道更多相关的内容。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "后面的内容是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个例子之后还有吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个理论的局限性可以讲讲吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来我们要解决什么问题？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我还想听后面的内容。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请继续这个话题。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请接着讲这个部分。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续说这个理论的应用。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个理论还能再展开说说吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请把这个主题讲下去。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我还想知道更多相关的细节。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我想了解更多关于这个现象的解释。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来还有其他的应用吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再深入讲讲这个现象吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能再详细说说吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请继续这个话题的讨论。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我还没听够，接着讲。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再讲点别的吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我对这个内容很感兴趣，继续讲。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "然后呢，我还想听。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请接着往下讲。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念的细节还能再补充吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续解释这个现象吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分很有意思，能再详细讲讲吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "然后我们要讲什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来讲什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来是什么内容？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念还没说完吧？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续说下一个部分。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分讲得不错，再讲点别的吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分很关键，继续讲。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再详细说说这个现象吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我还想听更多关于这个的。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我想知道更多相关的例子。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个主题我很感兴趣，继续。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来讨论什么主题？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着往下说。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续解释费米面的概念吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "然后讲什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续解释这个现象。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请继续阐述这个问题。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "下一个知识点是什么呢？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来的部分是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "还有其他相关的内容吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个原理还有其他应用吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我想知道后续的内容。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "后面的内容也很重要，讲吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "还想了解更多相关内容。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再讲点相关的吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来的内容是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再详细解释一下。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能再详细说说这个过程吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个内容很有价值，继续分享吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念还有其他方面吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再讲一点这个概念的实际应用。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续介绍下一个相关概念。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续分析这个数据吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再举个例子说明一下。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分讲完后我们继续。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "还有更多细节吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能再补充一些吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来呢？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再深入一点讲。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分可以展开说说吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个原理还有后续吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个我还想再了解一下。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "下一个例子是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "然后呢，我在听。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分还没听完，继续。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分讲完了吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个还没说完吧？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲下一个知识点。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "请继续。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个例子很有意思，继续说下去。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再深入一点讲讲。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "再详细说说这个现象。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个理论的后续应用呢？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个话题不错，再听点。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续往下说。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个周末天气怎么样？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一部适合周末看的治愈系电影。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "电脑蓝屏了怎么办？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么用Photoshop修图",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "附近有什么新开的咖啡馆",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "你喜欢什么运动？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "为什么天空是蓝色的？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我查一下北京到上海的高铁时刻表。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个产品的保修期是多久？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "手机屏幕突然黑屏了怎么办？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么用Photoshop抠图？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天是几号？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天早上八点的闹钟帮我设置一下",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "下周要下雨，出门记得带伞。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我的笔记本电脑蓝屏了，该怎么解决？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我的手机突然黑屏了，可能是什么原因？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个软件的操作流程有点复杂，能简单说一下吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "你觉得这个学期的课程难不难？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一部适合周末看的喜剧电影。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "教我几个快速记忆单词的方法。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本适合初学者的心理学书籍。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这篇文章的主要观点是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天吃什么好呢？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我的手机突然开不了机了，怎么回事？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么做PPT？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本关于历史的书籍",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "介绍一下量子力学。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "你平时喜欢什么运动？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我想知道这款护肤品的主要成分。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天下午3点能帮我订一份外卖吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一款性价比高的笔记本电脑。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "你知道附近哪家咖啡店的拿铁比较好喝吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "周末去爬山怎么样？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我的笔记本电脑很卡，怎么清理？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "现在几点了？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "教我弹吉他的和弦怎么按。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本最近在读的好书。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一个适合新手的烘焙食谱",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么设置手机的闹钟？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何提高睡眠质量",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么区分兔子的公母？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这首背景音乐叫什么名字？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我的手机好像没电了，你知道哪里可以充电吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "周末去公园野餐需要带什么",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本科幻小说。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天天气怎么样？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么用Excel做数据统计",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个单词是什么意思？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "附近的健身房有什么器材",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我订一张明天去上海的高铁票。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何缓解考试焦虑",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个月的电费好像有点高，是什么原因呢？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "介绍一下端午节的习俗。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我的手机突然开不了机了怎么办？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个周末去爬山怎么样？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么用Excel制作柱状图？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "讲个笑话吧。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天下午的会议取消了，我现在有空。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何处理工作中的压力",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么才能提高英语口语水平？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我的宠物猫不爱吃饭，该怎么办？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个季节适合种什么花？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我订一张明天去广州的机票。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天有什么安排？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "周末去爬山，穿运动鞋还是休闲鞋比较好？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个周末去看电影好吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本适合初中生读的历史书。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "分享一首最近单曲循环的歌。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我设置一下手机闹钟，明天早上7点。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一个搞笑的综艺节目",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我想了解一下最新的智能手机型号有哪些。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一款适合新手的入门相机。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一个学英语的APP",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何用烤箱烤蛋糕？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么用微波炉热牛奶",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "下周要交的报告还没开始写，好焦虑。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一部适合周末看的治愈系电影",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天天气怎么样，适合穿什么衣服",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "分享一个有效的时间管理方法。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我家的猫最近不爱吃饭，是什么原因？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "周末想去公园野餐，需要准备哪些东西？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "介绍一下端午节的由来和习俗。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么做红烧肉？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "冰箱里还有牛奶吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "为什么树叶到了秋天会变黄？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我需要预约下周三下午的医生。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "冰箱里的牛奶快喝完了，记得去超市买一瓶。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "你知道附近哪家咖啡馆评价比较好吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "家里的冰箱不制冷了，应该找谁修？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "为什么夏天白天比冬天长？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这道数学题的第三步是怎么算出来的？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个周末的天气怎么样？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "下周三的会议改到周四上午了。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何设置手机闹钟",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我规划一下三天的云南旅游行程。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我把这封邮件转发给张三。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "介绍一下量子力学的基本概念。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "教我怎么做提拉米苏。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "周末想去公园野餐，推荐一个地点吧。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何做一道简单的红烧肉？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天下午有空吗？我们一起去看电影吧。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请问附近有什么好吃的餐厅？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一个好用的办公软件。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "你最喜欢的季节是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天要交的报告还没写完，怎么办？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何快速背单词",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "你能帮我看看这个PPT有没有语法错误吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "你会弹吉他吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我的宠物猫最近不爱吃东西，怎么办？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天吃什么比较好",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我昨天买的水果放在哪里了？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一部适合周末看的喜剧电影",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一个适合学生党用的平价护肤品。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何提高英语口语水平？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么煮一碗好吃的面条",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一个旅行的小众目的地",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我把文件转换成PDF格式。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么用Photoshop修图？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "周末去爬山需要准备哪些装备？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一个适合初学者的瑜伽课程。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这道菜的做法能分享一下吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天会下雨吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "分享一个有趣的冷知识。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本适合初学者的编程入门书。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天周末，你打算去哪里玩？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我写一段生日祝福短信。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我查一下从北京到上海的高铁时刻表。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个周末去爬山需要准备什么装备？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何提高英语口语流利度？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何用微波炉加热米饭？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "冰箱里的牛奶过期了，还能喝吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我想了解一下猫咪的常见疾病有哪些。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个单词的意思是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我的手机为什么开不了机？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我忘记带钥匙了，你能帮我开门吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "冰箱里有牛奶吗？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "附近的超市几点关门",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我查一下快递到哪了",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天早上几点日出",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个项目的截止日期是哪天？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "周末去爬山需要准备什么装备",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本关于心理学的入门书籍。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天去公园野餐需要带什么东西？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我想知道如何辨别真假翡翠。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我看看这篇论文的摘要写得怎么样。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个季节适合去哪里旅游？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天中午吃什么好呢？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个月的工资什么时候发？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么用PPT做一个好的演示文稿",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "下周去露营需要准备什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这部分没太跟上",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "感觉有点绕",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没太明白怎么回事",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这里好像卡住了",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "思路有点乱",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这步没看明白",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "感觉有点模糊",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没跟上前面的内容",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这部分理解不深",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "好像哪里不对",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没get到点",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "感觉有点混乱",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这部分没吃透",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没明白",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "不懂",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "思路转不过来",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没明白这个逻辑",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这里有点懵",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "感觉没连接上",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这部分没跟上节奏",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没太理清楚",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "感觉有点懵圈",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这步卡壳了",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没明白这个概念",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "感觉有点摸不着头脑",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这部分没头绪",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "没跟上你的思路",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "感觉有点绕不过来",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个概念好像绕不过来",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "感觉没抓住重点",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这块内容有点模糊",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "怎么想都不太明白",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "什么是口红",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "oss是什么",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是灵活用工",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "OSS是什么",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何做提拉米苏",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "雅思考试考什么",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是区块链",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "北京到上海高铁多久",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是瑜伽",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何学习Python",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是垃圾分类",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么养多肉植物",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是SWOT分析",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何做PPT设计",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是云计算",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么辨别真假翡翠",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是交响乐",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何办理签证",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是SEO优化",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么养宠物猫",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是纳米技术",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何做蛋糕",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是星座运势",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么用Excel做图表",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是IP地址",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何煮一杯咖啡？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一部好看的电影",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么做PPT比较好？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "附近有什么好吃的餐厅？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Excel怎么求和？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是人工智能？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一本好书",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么骑自行车？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "冰箱不制冷了怎么办？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是区块链？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "周末去哪里玩比较好？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么用微波炉加热食物？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个游戏怎么玩？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是光合作用？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么写一篇作文？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么牌子的洗发水好？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么用Word排版？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天有什么重要的会议？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是市场经济？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "怎么打羽毛球？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个手机怎么恢复出厂设置？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是防晒霜",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐几部喜剧电影",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "如何使用Excel制作图表",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "推荐一部最近好看的电影",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请简述金属导电性的自由电子理论基本假设。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面与固体电子态密度有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用布拉格方程解释X射线衍射在固体结构分析中的应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下声子的概念及其在晶格振动中的作用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "禁带宽度与半导体掺杂浓度有什么联系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请比较一维和三维晶体中电子能带结构的主要差异。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何解释金属的光电效应与绝缘体的根本区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述布洛赫定理的数学表述及其物理意义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "德拜温度与固体熔点之间存在怎样的关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述金属超导体的迈斯纳效应原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米能级与温度对电子占据概率的影响有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用莫特绝缘体理论解释过渡金属氧化物的绝缘性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下布里渊区的定义及其在能带计算中的作用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子散射机制主要有哪些类型？各自的物理根源是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请比较紧束缚近似和正交平面波方法在能带计算中的优缺点。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用能带理论解释n型和p型半导体的导电特性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下金属-绝缘体转变的Mott-Hubbard模型基本思想。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫波函数的周期性与晶体的平移对称性有什么关联？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "德拜模型和爱因斯坦模型在描述晶格热容时有哪些异同点？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述高温超导体的铜氧面层电子结构特点。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面嵌套现象如何影响金属的超导转变温度？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用电子声子相互作用理论解释BCS超导电性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下肖特基缺陷和弗仑克尔缺陷的形成条件及区别。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带中的有效质量与电子惯性有什么关系？如何计算？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请比较简单立方、面心立方和体心立方晶体的费米面拓扑结构。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述布拉格反射的原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面与费米能级有什么联系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用莫特绝缘体模型解释绝缘体的成因？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下声子的色散关系形式。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的霍尔效应与载流子浓度有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理的核心结论是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "德拜温度和爱因斯坦温度的物理意义有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何从能带结构解释半导体的导电性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下金属-绝缘体转变的Mott理论。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布里渊区的定义和作用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子散射对金属电导率有什么影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "近自由电子模型与紧束缚模型的基本假设差异？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用费米面嵌套解释超导配对机制？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下卢瑟福背散射技术的原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的低温比热容与声子有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格定律和劳厄方程有什么联系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用能带理论解释导体、半导体和绝缘体的区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下费米面拓扑结构对金属性质的影响。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子与电子的相互作用如何影响金属的导热性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "莫特-Hubbard模型的核心参数是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用X射线衍射实验确定晶体结构？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的磁致电阻效应与巡游电子磁性有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下布洛赫波函数的周期性和正交性。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "德拜模型和爱因斯坦模型在低温下的比热容结果有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用紧束缚近似推导s-p跃迁的能带结构？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述费米面的构造方法。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性与声子散射有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用莫特绝缘体模型解释过渡金属氧化物的绝缘性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下布拉格反射的几何条件。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释一下为什么半导体的禁带宽度随温度升高而减小？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "紧束缚近似和正交平面波方法有什么联系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请说明布洛赫定理的核心结论及其物理意义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释金属-绝缘体转变的Mott-Hubbard模型机制。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下声子色散关系的实验测定方法。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何从能带结构解释n型半导体的导电机理？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面嵌套现象对金属的物理性质有什么影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "比较近自由电子近似和紧束缚近似在处理能带问题时的适用范围。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述超导体的迈斯纳效应及其物理本质。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释为什么在低温下，电子-声子相互作用会导致超导转变？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下倒格子的定义及其与正格子的关系。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用德拜模型解释固体的比热容随温度变化的规律？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的电阻随温度升高而增大，而半导体的电阻随温度升高而减小，这种现象的微观原因有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请说明布洛赫波函数的基本特性。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释为什么一维晶体中不能存在严格的自由电子能带结构？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下布里渊区的概念及其在能带理论中的作用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面与金属的哪些物理性质直接相关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用能带理论解释半导体的P-N结单向导电性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "比较布拉格反射和康普顿散射在物理机制上的异同。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述金属的自由电子气模型的基本假设和局限性。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释高温超导体的铜氧面中，电子配对的可能机制。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格反射与康普顿散射有什么本质区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用晶格振动理论解释固体的热膨胀现象？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下金属的费米面拓扑结构特点。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带的形成与孤立原子能级有什么联系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请解释为什么绝缘体的禁带宽度比半导体大？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性与费米面的位置有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格定律与布喇格反射的物理意义是否相同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何通过X射线衍射实验测定晶体结构？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述紧束缚近似的基本思想和适用范围。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "导体、半导体和绝缘体的能带结构有哪些主要差异？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么低温下金属的比热容会偏离杜隆-珀替定律？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下费米能级的定义及其在金属中的意义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理与晶体周期性边界条件有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请解释电子态密度的物理含义及其与能带结构的联系。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子散射对金属导电性的影响机制是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的霍尔效应与费米面的形状有什么关联？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下晶格振动谱的测量方法及其物理意义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么半导体的导电性随温度升高而增加？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "紧束缚近似与近自由电子近似在处理电子态时有什么不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请解释超导体的迈斯纳效应及其物理本质。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的杨氏模量与能带结构有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用能带理论解释半导体的PN结单向导电性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下高温超导体的铜氧面层结构对其超导特性的影响。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述金属导电性的自由电子理论原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面与布里渊区的关系是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用晶格振动解释绝缘体的电绝缘性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下布拉格反射的具体条件。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子与光子在固体中的相互作用有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请比较一维和三维晶体的能带结构差异。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何通过X射线衍射实验测定晶格常数？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述金属的霍尔效应实验原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理在固体电子态中的核心作用是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请解释绝缘体与半导体的能带隙差异。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面拓扑结构对金属的物理性质有何影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用德拜模型计算固体的热容温度关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述超导体迈斯纳效应的实验现象。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "紧束缚近似与正交平面波方法有什么联系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请说明晶体结构中配位数与致密度的关系。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用能带理论解释半导体的pn结导电机制？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述晶格振动的色散关系如何影响热传导？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米能级在金属和半导体中的位置有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述固体中电子的有效质量概念。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用莫特绝缘体模型解释d电子的强关联效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述声子谱的实验测定方法有哪些？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的费米面嵌套现象是如何产生的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请比较正常金属与超导金属的电子态密度差异。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用布洛赫波描述晶体中的电子运动状态？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述晶体缺陷对载流子输运性质的影响机制。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述金属的导电性与能带结构的关系。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格定律和劳厄方程在描述X射线衍射现象时有何联系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用费米面概念解释金属的电导率温度依赖性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下布里渊区的几何意义及其在固体电子结构分析中的作用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是声子？其与晶格振动有何关联？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请解释为什么绝缘体在低温下也不导电。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带理论与近自由电子近似的主要假设和适用范围有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何计算一维晶格的振动频率和格波色散关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格散射与康普顿散射在机制上有什么本质区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述费米-狄拉克分布函数的物理意义及其在金属电子统计中的应用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理的核心结论是什么？它对描述晶体中电子状态有何重要性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的霍尔效应与能带结构中的哪些因素相关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子散射机制对金属热导率的影响体现在哪些方面？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下肖特基缺陷和弗兰克尔缺陷在晶体结构中的形成条件和区别。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "劳厄斑点的分布规律与晶体结构的对称性有何关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请解释为什么金刚石具有高硬度和低导电性。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "紧束缚近似与正交平面波方法在处理固体电子波函数时有何不同的出发点？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何从能带结构计算金属的费米面拓扑？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下超导体的迈斯纳效应及其与正常导体的完全抗磁性差异。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的泊松比与费米面嵌套效应有什么关联？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请简述低温下晶格振动对比热的贡献（德拜模型）。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格反射中，不同晶面间距的原子面对衍射峰位置的影响规律是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面嵌套如何导致金属的超导转变温度变化？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "2DEG是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是二维电子气",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述固体物理学在现代技术（比如手机、电脑）中的应用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "固体物理有哪些应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是表面物理学？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述一下Bloch定理的内容和意义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带是啥？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带",
+    "intent": "question_physics"
+  },
+  {
+    "text": "PN结咋形成的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "位错分哪几种？有啥影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么晶体中的原子振动不能用简单的简谐振子模型来描述？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是自由电子模型？它的局限性在哪？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是有效质量？它和电子的真实质量一样吗？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "有效质量和真实质量一样吗？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是晶体中的对称性操作？举个例子。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请给我举个晶体对称操作的例子。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面和布里渊区有什么联系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述一下德拜模型。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "德拜模型",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是声子",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉菲点阵有几种？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉菲点阵",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是能带？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带",
+    "intent": "question_physics"
+  },
+  {
+    "text": "2DEG是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是2DEG",
+    "intent": "question_physics"
+  },
+  {
+    "text": "二维电子气",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何用晶格振动解释固体的热膨胀现象？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "描述一下莫特绝缘体的形成机制。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性与绝缘体的禁带宽度有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是红烧肉？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下Excel里的VLOOKUP函数",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "光合作用和呼吸作用的区别是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下区块链的基本原理",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是SWOT分析？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请解释一下什么是温室效应",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是丝绸之路？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是人工智能",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是彩虹？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "A/B测试的原理是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是唐三彩？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是马拉松？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是JSON格式？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是巴洛克建筑",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是SWOT分析模型？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是区块链",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是莫高窟？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是瑜伽？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是JavaScript？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是文艺复兴三杰",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是思维导图？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是爵士乐",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是SWOT？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是区块链技术？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明一下光合作用和呼吸作用的区别？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释下什么是丝绸之路？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是量子纠缠？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明一下Excel中的VLOOKUP函数？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是温室效应？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是C2C商业模式？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明一下《哈姆雷特》的主要情节？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释下什么是免疫系统？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是活字印刷术？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明一下什么是CSS？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释下什么是消费者剩余？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是哥特式建筑风格？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明一下什么是细胞分化？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释下什么是SWOT分析？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是文艺复兴三杰？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明一下什么是Java语言？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释下什么是地震？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是O2O商业模式？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明一下什么是歌剧？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释下什么是DNA？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是郑和下西洋？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明一下什么是Photoshop软件？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下区块链的分布式账本原理",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明什么是SWOT分析模型",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是光合作用的过程？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下罗马帝国的兴衰原因",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是用户画像的构建方法？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下C++中的多态性是什么",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是印象派绘画的特点？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明什么是细胞凋亡？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下辛亥革命的历史意义",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是KPI考核体系？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下Java中的异常处理机制",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是哥特式建筑的典型特征？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明什么是细胞分化？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下丝绸之路的历史作用",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是长尾效应？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下JavaScript中的闭包是什么",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是表现主义文学的代表作家？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明什么是细胞呼吸？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下安史之乱的背景和影响",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是品牌定位？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下Python中的列表和元组有什么区别？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是超现实主义艺术的代表作品？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请说明什么是细胞有丝分裂？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下洋务运动的主要内容和失败原因",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下区块链的共识机制是什么",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "DNA的复制和转录有什么区别？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请解释一下什么是唐三彩",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是量子计算？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释下什么是光合作用",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是印象派绘画？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请解释一下什么是丝绸之路",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是神经网络？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释下什么是细胞凋亡",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是包豪斯设计风格？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是长尾理论？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请解释一下什么是都江堰水利工程",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是机器学习？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释下什么是酶的活性",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是哥特式建筑？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是波特五力模型？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请解释一下什么是安史之乱",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是云计算？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释下什么是细胞分化",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是表现主义文学？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是内容营销？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请解释一下什么是玄武门之变",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是端午节？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下Excel的VLOOKUP函数是什么。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "光合作用和呼吸作用有什么区别？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是区块链技术？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是SWOT分析。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是云计算。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是SEO优化。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是《蒙娜丽莎》？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是5G技术。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是细胞凋亡？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是市场营销4P理论。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是文艺复兴？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是人工智能。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是基因编辑？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是供应链管理。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是区块链的共识机制。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是科举制度？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是云计算的服务模式。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "DNA的结构和RNA的结构有什么区别？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "介绍下什么是SWOT分析模型？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是围棋的气？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是操作系统？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "介绍下什么是波特五力模型？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是足球的越位规则？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是相对论？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是云计算？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "介绍下什么是4P营销理论？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是工业革命？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是篮球的三秒违例？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是虚拟现实技术？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是基因突变？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "介绍下什么是长尾理论？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是乒乓球的旋转类型？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是黑洞？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下川菜的回锅肉怎么做",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "光合作用和呼吸作用的区别",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请解释一下敦煌莫高窟的历史价值",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "计算机的CPU和GPU有什么区别？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是协奏曲？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下SEO优化是什么",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "有氧运动和无氧运动的区别",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下云计算的基本原理",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "中国的四大发明是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是SWOT分析的具体应用？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下如何制作手工面包",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是基因编辑技术？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下电影蒙太奇的原理",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是人工智能中的神经网络？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下市场营销中的4P理论",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是短跑和中长跑的区别？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是油画颜料",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是电子商务的C2C模式？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下什么是垃圾分类",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是景德镇的青花瓷？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下PPT中动画效果的原理",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "瑜伽和普拉提有什么区别？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "等一下，这个声子的概念我有点没跟上。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "你刚才说的那个布里渊区能再解释一遍吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这部分有点抽象，我没太理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "有点糊涂了，我们是讲到哪里了？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "换个简单的说法可以吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面的形状到底怎么确定的？我好像记混了推导过程。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个布洛赫定理的物理意义是不是就是说电子在晶体中是周期性运动的？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "等电子陷阱和杂质能级有什么区别？我感觉有点搞混了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "能带结构的计算方法太多了，我现在脑子有点乱，需要理一理。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个晶格振动和热学性质的关系，我还是没明白是怎么联系起来的。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "你能再讲一遍那个紧束缚近似的步骤吗？我刚才走神了没听清楚。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个布拉格反射的条件，我总觉得和x射线衍射的关系没理顺。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米能级在金属和半导体中的位置有什么不同？我好像没记住。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个倒格子到底有什么用啊？感觉学了半天也不知道怎么用它解决问题。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "等一下，这个电子共有化运动的概念我还是没太懂，能举个例子吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子散射导致电阻，这个逻辑链条我有点断了，需要再顺一遍。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个莫特绝缘体和巡游电子绝缘体的区别是什么？我记不清了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫波函数的正交归一性，我好像推导错了，能再核对一下吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个电子态密度的定义，我感觉理解得很模糊，需要重新讲一遍。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "你刚才说的那个能隙的形成原因，我还是没太明白是怎么回事。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个晶格振动的色散关系，我总觉得和连续介质模型的结果对不上。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面嵌套的概念，我好像没接触过，需要先解释一下背景吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个有效质量张量的物理意义是什么？为什么要引入这么一个量？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个金属-半导体接触的势垒高度，我算出来总是和理论值对不上，哪里错了？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "等一下，这个杨-特勒效应是不是只发生在特定的离子结构中？我有点记不清条件了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面到底是什么意思啊？我听着还是懵的。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "能带结构的形成过程，你能再讲慢一点吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个电子共有化模型太抽象了，没搞明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫定理的推导过程，我没跟上前面的步骤。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米能级和费米温度有啥区别？讲得太快了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒格子是怎么从正格子推导出来的？能再重复下吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个紧束缚近似模型的假设条件，我没听清楚。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子的散射机制，我还是不太明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布里渊区的高对称点是怎么确定的？能说详细点吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子的有效质量概念，感觉很模糊。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属的导电性用能带理论怎么解释？没听明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个密度泛函理论的基本原理，能换个例子说明吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布拉格反射和X射线衍射的关系，我有点混了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "能带中的禁带是怎么形成的？再讲一遍吧。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个费米面嵌套是啥意思啊？完全没概念。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒空间和实空间的关系，感觉没理解透。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在晶体中的运动方程，我没跟上推导。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个声子谱的计算方法，你能再讲一遍吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属和半导体的能带结构差异，没听明白区别。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "这个准粒子的概念太抽象了，能不能简单说下？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "等一下，这个费米面的形状怎么确定啊？我好像没明白推导过程。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫定理里的周期性边界条件，刚才讲的时候我走神了，能再重复一下吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "能带结构为什么会有禁带啊？这个概念有点绕，我没太搞懂。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "声子和光子的概念有点混，你能用更简单的话解释一下吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "我有点没跟上，刚才讲的那个紧束缚近似方法具体是怎么应用的？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米面在金属和半导体中的差异，你能再对比说明一下吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布里渊区的划分规则，我好像漏听了一部分，能再梳理一遍吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在晶体中的平均自由程和散射机制，这部分太抽象了，没太理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "你刚才说的那个有效质量，它的物理意义到底是什么啊？我没太明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "等一下，我有点糊涂了，我们现在是讲到晶格振动还是电子能带了？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属的导电性和费米面的关系，这个逻辑链条我没串起来，能再讲讲吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒格子的定义和正格子的关系，这个概念太模糊了，需要你再解释。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "能态密度函数是怎么计算出来的？这个推导过程我好像没听明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "刚才讲的那个准经典近似，具体是怎么处理电子运动的？能再举个例子吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "布洛赫波函数的正交归一性，这个性质我有点记不清了，能再强调一下吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "半导体的PN结原理，这个部分太复杂了，我没跟上思路。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "你刚才说的那个声子色散关系，它的物理意义是什么？我没太明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "晶体场和自旋轨道耦合，这两个概念能分开解释一下吗？我有点混了。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "费米能级和温度的关系，这个推导过程我好像漏了，能再推导一遍吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "电子在晶体中的运动，为什么会出现有效质量这个概念啊？我没太理解。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "等一下，我没太明白为什么能带是由原子能级分裂形成的？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "倒易点阵和正易点阵的区别，这个部分我有点糊涂，能再对比一下吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "紧束缚近似和近自由电子近似的适用条件，这个我没搞清楚，能总结一下吗？",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "你刚才讲的那个电子气模型，它的基本假设是什么？我没太记住。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "金属的德哈斯-范阿尔芬效应，这个现象和费米面有什么关系啊？我没太明白。",
+    "intent": "clarification_request"
+  },
+  {
+    "text": "嗯，明白了，然后呢？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个我懂了，继续吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "关于能带理论还有其他的吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接着说。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "好的，那下一个内容是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "明白了，继续讲这个主题吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我想听听更多相关的内容。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念很清楚，接下来呢？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续深入讲下去吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "那接下来的部分是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我明白了，能再详细说说吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个讲得不错，继续。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "好的，那接下来会涉及到什么内容？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "明白了，再讲一个相关的例子吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲，我在听。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分理解了，接下来是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我想知道接下来的发展。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念很清晰，继续讲吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "好的，那我们继续下一个话题？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "明白了，再深入一点讲讲这个问题。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续，我很感兴趣。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个讲完了吗？接下来还有内容吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "明白了，那下一步是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续吧，我想听听更多细节。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念挺有意思，再深入讲讲？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "好的，那下面呢？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个例子很清楚，继续分析吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我想知道更多相关的内容。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "然后呢，这个理论有什么应用吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续这个话题吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分我理解了，接下来讲下一个？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我还想知道更多细节。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "那接下来讨论什么问题？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个现象背后的原理是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "好的，继续讲吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "关于这个现象还有其他解释吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分讲完了吗？没有的话继续。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我对这个领域很感兴趣，能多讲点吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个例子很好，继续分析下一个吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能再深入探讨一下吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我明白了，继续往下说吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念还挺重要的，再补充点例子？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "还想听听你对这个的看法。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念很有意思，能再深入说说吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来的内容是什么方向？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "好的，那继续讲下一个吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个我之前没太明白，现在清楚了，继续吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "那下面会讲到哪里？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能再详细解释一下刚才提到的那个例子吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个理论还有什么实际应用吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "行，我听着呢，继续吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来的内容和现在讲的相关吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个我大概了解了，你继续说。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "还想知道更多关于这个现象的细节。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "那接下来我们要讨论什么主题？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个部分讲完之后，下一步是什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "我很感兴趣，继续讲下去吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "能再举个例子说明一下吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个内容挺有用的，继续讲吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "那下面还有什么需要我注意的吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念和之前学的有联系吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "好的，那接下来呢？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个概念我理解了，继续讲下一个吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "关于这个现象，还有其他细节吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "明白了，那接下来我们要讨论什么？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个我听明白了，再详细说说吧。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "继续讲你刚才说的那个理论。",
+    "intent": "continue_request"
+  },
+  {
+    "text": "嗯，我懂了，然后呢？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "这个内容挺有意思的，能多讲点吗？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "接下来还有什么要讲的？",
+    "intent": "continue_request"
+  },
+  {
+    "text": "费米面",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述金属导电性的自由电子理论",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理的物理意义是什么",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子散射机制有哪些",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释为什么绝缘体有带隙而金属没有",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是布里渊区",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的比热容为什么与温度有关",
+    "intent": "question_physics"
+  },
+  {
+    "text": "超导体的迈斯纳效应",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带结构计算方法有哪些",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面嵌套的作用",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释卢瑟福背散射谱的原理",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是杨-特勒效应",
+    "intent": "question_physics"
+  },
+  {
+    "text": "半导体pn结的能带图如何绘制",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么合金的熔点通常低于纯金属",
+    "intent": "question_physics"
+  },
+  {
+    "text": "磁有序和反铁磁性的区别",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释金属-绝缘体转变的Mott理论",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子色散关系的实验测量方法",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是瓦尼尔函数",
+    "intent": "question_physics"
+  },
+  {
+    "text": "超晶格的电子态密度如何计算",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么石墨烯具有零带隙",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面拓扑与金属输运性质的关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释电子全息术在固体物理中的应用",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是电荷密度波",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带理论和紧束缚近似的关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的电阻随温度变化的原因",
+    "intent": "question_physics"
+  },
+  {
+    "text": "元胞定义？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "激子",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述一下BCS理论如何同时解释零电阻和同位素效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带理论",
+    "intent": "question_physics"
+  },
+  {
+    "text": "霍尔效应讲讲？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面的拓扑性质对金属导电性有何影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么声子散射会导致金属在高温下电阻增加？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属和绝缘体在能带结构上的主要区别是什么",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是布洛赫定理，它在固体物理中有何重要意义",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述一下BCS理论如何解释超导体的零电阻现象",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带理论中价带和导带的区别是什么",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子在晶体中的运动为什么会有有效质量",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属和半导体的导电性随温度变化趋势不同的原因",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面是如何定义的，它与电子态密度有什么关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "超导体的迈斯纳效应是什么，它与零电阻有何关联",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是布拉格反射，它在X射线衍射中有什么应用",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么半导体的禁带宽度随温度升高而减小",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的电阻和超导体的电阻在低温下的行为有何不同",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子是什么，它如何与电子相互作用",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫波函数的特点是什么，它如何描述晶体中的电子",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米能级的物理意义是什么，它在金属和半导体中的位置有何不同",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的霍尔效应如何用来判断载流子类型",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带理论是如何解释固体的导电、半导和绝缘性质的",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么晶体的对称性会影响电子的能带结构",
+    "intent": "question_physics"
+  },
+  {
+    "text": "超导体的临界温度受哪些因素影响，如何提高",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属和半导体的载流子浓度随温度变化的规律有何不同",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是费米面嵌套，它对金属的物理性质有什么影响",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子有效质量与惯性质量的区别是什么，如何测量",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理如何推导出电子在晶体中的运动方程",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属和超导体在磁场中的行为有何差异，迈斯纳效应的作用是什么",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面拓扑结构对金属输运性质有何影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请解释在低温下，超导体的迈斯纳效应与正常导体的完全抗磁性有何本质区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子色散关系的物理意义是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带重叠是如何导致半金属性质的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理的核心假设是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的电导率与载流子浓度和迁移率的关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么半导体的禁带宽度随温度升高而减小？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是瓦尼尔函数，它在固体物理中有什么应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "倒格子与正格子的关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "高温超导体的铜氧面结构为什么能实现高Tc？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子有效质量与能带曲率的关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "铁磁体的居里温度由哪些因素决定？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述金属-绝缘体转变的Mott理论",
+    "intent": "question_physics"
+  },
+  {
+    "text": "X射线衍射在固体结构分析中的原理",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是自旋轨道耦合，它如何影响电子能级？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的德哈斯-范阿尔芬效应产生的原因",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面嵌套对超导配对对称性的影响",
+    "intent": "question_physics"
+  },
+  {
+    "text": "半导体pn结的能带图是怎样的，内建电场如何形成？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么金刚石具有高硬度和半导体性质？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "一维晶格的紧束缚近似下，能带结构的特点",
+    "intent": "question_physics"
+  },
+  {
+    "text": "请解释在高温高压下，物质可能出现的新物态",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫波函数的形式及其物理意义",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的低温比热容为什么由电子气和声子气共同贡献？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是电荷密度波，它与 Peierls 相变有何关联？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "拓扑绝缘体的表面态有哪些独特的电子性质？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面拓扑",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属与半导体的导电性差异原因？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么声子散射会降低金属的导电性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理的物理意义？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格反射公式推导？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "磁滞回线的主要参数有哪些？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "高温超导体的铜氧面结构特点？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的费米能级在绝对零度时如何确定？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "一维紧束缚近似下的能带结构？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是超导的迈斯纳效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "卢瑟福背散射实验的原理和应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "铁磁性材料的居里温度是怎么定义的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的泊松比与什么因素有关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "倒格子的定义和作用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子谱的实验测量方法有哪些？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面嵌套对金属超导电性的影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫波函数的表达式是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么硅和锗的禁带宽度不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是金属的霍尔效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶格失配度对异质结性能的影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "X射线衍射峰宽化的原因是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述金属与绝缘体在能带结构上的主要区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么高温超导体的Tc与CuO2层厚度有关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫定理",
+    "intent": "question_physics"
+  },
+  {
+    "text": "如何计算固体的态密度？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "量子霍尔效应的实验条件是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "一维晶格的紧束缚近似",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子-声子相互作用",
+    "intent": "question_physics"
+  },
+  {
+    "text": "反铁磁性与铁磁性的磁结构差异？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带底电子有效质量的表达式？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "固体比热的爱因斯坦模型与德拜模型的区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么布拉格反射能用于X射线衍射分析晶体结构？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "激子的结合能与哪些因素有关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的电阻随温度变化的规律？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子谱的实验测量方法？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "紧束缚近似下的s-p杂化效应",
+    "intent": "question_physics"
+  },
+  {
+    "text": "拓扑绝缘体的表面态特性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是Wannier函数？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面的拓扑对金属输运性质的影响？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "固体中电子的有效质量张量如何表示？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫波函数的周期性条件是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "反铁磁体的奈尔温度定义？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属导电性的微观机制？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "高温超导体的铜氧面结构如何影响其超导转变温度？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为啥金刚石硬度那么大啊？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释一下布拉格反射的条件和应用",
+    "intent": "question_physics"
+  },
+  {
+    "text": "半导体pn结的工作原理是啥",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶体缺陷对材料强度的影响机制",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子色散关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子自旋共振的原理是什么",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为啥合金的熔点通常比纯金属低",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布里渊区",
+    "intent": "question_physics"
+  },
+  {
+    "text": "二维电子气的形成条件和输运特性",
+    "intent": "question_physics"
+  },
+  {
+    "text": "铁磁性材料的居里温度与原子磁矩的关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "倒格子",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为什么绝缘体的能带是满带而导体是导带",
+    "intent": "question_physics"
+  },
+  {
+    "text": "约瑟夫森结的工作原理",
+    "intent": "question_physics"
+  },
+  {
+    "text": "马氏体相变的晶体结构变化特点",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的德拜温度与弹性模量的关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子散射对热导率的影响因素",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面嵌套与超导配对的关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "为啥石墨能导电但金刚石不能",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格定律",
+    "intent": "question_physics"
+  },
+  {
+    "text": "表面态的形成原因及其实验观测方法",
+    "intent": "question_physics"
+  },
+  {
+    "text": "莫特绝缘体的成因",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述布拉格定律及其在X射线衍射中的应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带结构和能隙的关系是什么",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属和半导体的导电性差异原因",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子谱",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面的拓扑结构",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是布拉格反射？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述费米面的定义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是声子？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释光电导效应的物理机制。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述晶格振动对固体比热的影响。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释库珀对的形成条件。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是维格纳-赛兹原胞？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述霍尔效应的原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是自旋轨道耦合？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释PN结的单向导电性。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述高温超导的铜氧化物模型。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是分数量子霍尔效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释电子全息术在固体物理中的应用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是石墨烯的狄拉克锥结构？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述金属-绝缘体转变的Mott理论。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释超晶格的超晶格效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述磁有序和反铁磁性的区别。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是巨磁电阻效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释电子自组织生长的Stranski-Krastanov模式。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是拓扑保护表面态？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述费米面的定义",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释磁致伸缩现象",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带结构和电子态密度有何关联？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "倒格子是如何定义的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释晶体缺陷对材料导电性的影响",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述维格纳-赛兹原胞的构造方法",
+    "intent": "question_physics"
+  },
+  {
+    "text": "库珀对和声子之间有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释光电导效应",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述自旋霍尔效应",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是超晶格？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述佩尔斯不稳定性",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子局域化和哈伯德模型有什么联系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释约瑟夫森效应",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述肖特基缺陷和弗兰克尔缺陷的区别",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释电子能损失谱的原理",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是自旋玻璃态？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述能带理论的基本要点。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是费米面。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述倒格子的定义及其物理意义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是维格纳-赛兹原胞？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述高温超导体的研究进展。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是拓扑绝缘体？它与普通绝缘体有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是自旋轨道耦合？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述杨-特勒效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是佩尔斯不稳定性？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述费米面嵌套的概念。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是肖特基缺陷和弗伦克尔缺陷？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是超晶格？它有哪些应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述莫特转变。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是朗道费米面？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述维格纳晶体。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是表面态？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是自旋霍尔效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述能带结构的形成原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "维格纳-赛兹原胞与惯用原胞的区别是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是巨磁电阻效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述自旋霍尔效应的原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是约瑟夫森效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面嵌套在金属电子态中有何作用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述布洛赫定理的内容。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是肖特基缺陷？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是维格纳晶化？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述霍尔效应与量子霍尔效应的区别。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是贝里曲率？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是费米面拓扑？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述密度泛函理论的基本思想。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释布拉格反射现象",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面与金属导电性有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是超导态？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述维格纳-赛兹原胞的定义",
+    "intent": "question_physics"
+  },
+  {
+    "text": "库珀对和声子的相互作用机制是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释磁致电阻效应",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述自旋轨道耦合的概念",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述布洛赫定理的物理意义",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释超晶格的概念",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述电子态密度的定义及物理意义",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是Peierls畸变？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释霍耳效应及其应用",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述局域化与扩展态的区别",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释费米面拓扑对金属性质的影响",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述高温超导的铜氧化物模型",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是自旋电子学？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述能带理论的基本原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格反射和劳厄方程有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释金属-绝缘体转变现象。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述高温超导体的钉扎机制。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "维格纳-赛兹原胞",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释磁畴的形成原因。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "自旋电子学的主要研究内容是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述金属的电导率与温度的关系。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带结构和费米面有什么关联？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释超导转变温度的同位素效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "维格纳晶体是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述塞曼效应在固体物理中的应用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释晶体缺陷对材料光学性质的影响。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "库仑阻塞效应是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述莫特绝缘体的形成机制。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释肖特基二极管的工作原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述布拉格反射的原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释超导态的能隙概念。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述霍尔效应的物理机制。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面和金属导电性有什么关联？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是拓扑绝缘体？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述声子色散关系的定义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释布拉格定律的公式及意义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属和半导体的能带结构有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述居里温度的概念。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是维格纳晶格？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是杨-巴克斯特方程？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述高温超导的铜基模型。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "电子自旋共振的原理是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面嵌套现象如何影响金属的性质？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是超晶格？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是朗道费米面？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述能带理论的基本概念。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释金属-绝缘体转变的Mott机制。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "费米面和费米能级有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述维格纳-赛兹原胞的构造方法。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释磁致电阻效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述自旋轨道耦合的物理意义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释布拉格反射的条件。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述金属的电导率公式。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释霍尔效应的原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述超晶格的概念。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是瓦尼尔函数？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释维格纳晶化现象。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述朗道费米面的构造方法。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释约瑟夫森效应的条件。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述费米面嵌套的物理效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释金属-半导体接触的整流特性。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述分数量子霍尔效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格反射和康普顿散射有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "库珀对",
+    "intent": "question_physics"
+  },
+  {
+    "text": "自旋轨道耦合和交换作用有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述布洛赫定理的核心内容。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子色散关系和电子能带结构有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释肖特基缺陷和弗伦克尔缺陷。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述金兹堡-朗道理论在超导中的应用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "超晶格和普通晶体有什么区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释光电导效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是杨-米尔斯理论在凝聚态物理中的应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述费米面嵌套的物理意义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "约瑟夫森效应和正常隧道效应有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释序参量的概念及其在相变中的作用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述能带结构的形成机制",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布拉格反射和康普顿散射的区别",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释光电效应在固体中的应用",
+    "intent": "question_physics"
+  },
+  {
+    "text": "讲讲拓扑绝缘体的表面态特性",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是自旋-轨道耦合？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述高温超导的铜氧化物层结构特征",
+    "intent": "question_physics"
+  },
+  {
+    "text": "马德隆能",
+    "intent": "question_physics"
+  },
+  {
+    "text": "库仑阻塞和单电子隧穿效应有什么关系？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释维格纳晶体的形成条件",
+    "intent": "question_physics"
+  },
+  {
+    "text": "讲讲声子色散关系的物理意义",
+    "intent": "question_physics"
+  },
+  {
+    "text": "布洛赫波",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶界和位错在材料力学性能中的作用有何不同？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释巨磁电阻效应的物理机制",
+    "intent": "question_physics"
+  },
+  {
+    "text": "讲讲费米统计和玻色统计在固体中的应用差异",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是电子全息术？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述钙钛矿结构的基本特征",
+    "intent": "question_physics"
+  },
+  {
+    "text": "肖特基缺陷和弗伦克尔缺陷的区别",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释朗道费米面的构造方法",
+    "intent": "question_physics"
+  },
+  {
+    "text": "讲讲二维电子气的形成条件",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是Peierls相变？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述介电常数与固体中电子极化的关系",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述布拉格反射原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属和半导体的导电性有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释光电效应在固体中的应用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "能带结构的概念讲讲。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "库珀对的形成条件是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "拓扑绝缘体的表面态有哪些独特性质？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是磁致电阻效应？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述高温超导体的铜氧面结构特征。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "肖特基势垒是如何形成的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是杨-巴克斯特方程在低维系统中的应用？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述自旋轨道耦合对电子行为的影响。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释电子全息术在固体表征中的作用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述石墨烯的电子结构特点。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是朗道量子化？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释超导量子干涉装置（SQUID）的工作原理。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是维格纳结晶？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述巨磁电阻效应的物理机制。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是拓扑绝缘体的拓扑不变量？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释霍尔效应在固体物理中的应用。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属和绝缘体的导电性差异源于什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述倒格子的概念及其物理意义。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "库珀对是如何形成的？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释超导体的迈斯纳效应。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "拓扑绝缘体与普通绝缘体有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "自旋电子学的核心原理是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "声子的概念是什么？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释高温超导体的铜氧面结构特点。",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的德拜温度与什么因素有关？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "晶格振动",
+    "intent": "question_physics"
+  },
+  {
+    "text": "导体和绝缘体的能带结构有何区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释光电效应在固体中的表现",
+    "intent": "question_physics"
+  },
+  {
+    "text": "自旋电子学讲讲",
+    "intent": "question_physics"
+  },
+  {
+    "text": "简述能带结构理论的基本要点",
+    "intent": "question_physics"
+  },
+  {
+    "text": "金属的导电性和半导体的导电性有何本质区别？",
+    "intent": "question_physics"
+  },
+  {
+    "text": "解释什么是超导现象",
+    "intent": "question_physics"
+  },
+  {
+    "text": "什么是文艺复兴时期的人文主义思想？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述一下细胞凋亡与细胞坏死的区别。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "纳什均衡",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是区块链技术的共识机制？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "莫奈的《睡莲》属于哪种艺术流派？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下投资组合理论中的马科维茨模型。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述佛教中的‘因果律’概念。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是操作系统的内核？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下期权定价模型中的布莱克-斯科尔斯公式。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是用户画像？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述中国古代的‘科举制度’。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是酶的竞争性抑制？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是深度学习中的卷积神经网络？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "梵高的《星月夜》表达了怎样的艺术情感？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下风险对冲在金融衍生品中的应用。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是4P营销理论？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述唐朝的‘三省六部制’。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是细胞的有丝分裂过程？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下博弈论中的‘囚徒困境’。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是机器学习中的监督学习？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "毕加索的立体主义艺术特点是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下资本资产定价模型（CAPM）。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是巴洛克艺术风格的代表画家？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述区块链技术的核心特点",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是SWOT分析方法",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "牛顿第二定律的公式是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是孟德尔遗传定律？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述量子力学中的不确定性原理",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是神经网络的反向传播算法",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "印象派绘画的主要特征有哪些？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是机会成本？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述丝绸之路的历史意义",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是金融衍生品中的期权",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述罗马帝国的政治制度",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是市场营销中的4P理论",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是莫奈的代表作？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述C++语言中的继承机制",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是通货膨胀及其影响",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是弗洛伊德的精神分析理论",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述唐宋八大家的文学贡献",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是化学中的有机合成反应",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是《蒙娜丽莎》的艺术价值",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述云计算的服务模式有哪些",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是博弈论中的囚徒困境",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是DNA双螺旋结构的发现者",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述辛亥革命的历史背景",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是光合作用的光反应阶段？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述金融衍生品中的期权定价模型BS模型。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释一下机器学习中的梯度下降算法。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是巴洛克艺术的代表画家？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "对比市场营销中的4P理论和4C理论。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是甲骨文的主要内容？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释计算机网络中的TCP协议的三次握手过程。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述经济学中的边际效用递减规律。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释心理学中的自我效能感概念。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "对比语言学中的语义学和语用学的研究对象。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是化学中的有机化学反应机理？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述社会学中的社会分层理论。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是考古学中的地层学方法？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释教育学中的建构主义学习理论。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "对比体育科学中的有氧代谢和无氧代谢的区别。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是天文学中的黑洞形成机制？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述音乐理论中的和声进行规则。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是地理学中的板块构造学说？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释法学中的法律体系构成要素。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "对比新闻传播学中的议程设置理论和沉默的螺旋理论。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是哲学中的存在主义基本观点？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述动物行为学中的印随学习现象。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释计算机图形学中的光栅化技术。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是管理学中的SWOT分析模型？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述光合作用和细胞呼吸的区别。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "分析SWOT分析法在市场营销中的应用。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是CPI？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是二叉树数据结构？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "比较巴洛克与洛可可艺术风格的差异。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是期权合约？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述减数分裂的过程。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是深度学习？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "分析《哈姆雷特》的主题思想。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述资本主义经济危机的成因。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是神经网络算法？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "比较油画与水彩画的技法特点。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是货币政策？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述基因编辑技术CRISPR的原理。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "分析目标管理（MBO）的优缺点。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是印象主义音乐？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是通货膨胀？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述人工智能的发展历程。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释光合作用的基本过程。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是通货膨胀率？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "比较宏观经济和微观经济的研究对象。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述市场营销中的4P理论。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是股票指数？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释期权合约的基本概念。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是金字塔原理？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述项目管理中的关键路径法。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是TCP/IP协议？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释算法复杂度分析的基本方法。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述深度学习与传统机器学习的区别。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释二战转折点的主要事件。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是油画技法中的晕染法？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述印象派与现实主义的艺术特点。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是DNA双螺旋结构？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释细胞凋亡与细胞坏死的区别。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述通货膨胀率与失业率的关系",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释巴洛克艺术的主要特征",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "区块链技术的核心优势是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "描述五四运动的历史意义",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Python中的列表和元组有什么不同？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释光合作用的过程",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是边际效用递减规律？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述印象派绘画的特点",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "5G技术的关键技术有哪些？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Java中的多态性指什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释供需理论的基本原理",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "巴洛克与洛可可艺术风格的差异",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "区块链的共识机制是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是辛亥革命？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "JavaScript中的闭包是什么？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释边际成本的概念",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "印象派与后印象派的区别",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "5G和4G的技术对比",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是戊戌变法？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "Python中的装饰器有什么作用？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释机会成本的含义",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述一下金融衍生品中的期权定价模型？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "对比巴洛克艺术和洛可可艺术的风格差异。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释市场营销中的4P理论。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是区块链技术的智能合约？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "细胞凋亡",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述唐朝的安史之乱及其影响。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是股票市场的市盈率？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是计算机网络中的TCP协议？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释印象派绘画的主要特点。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是企业战略中的SWOT分析？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述基因编辑技术CRISPR-Cas9的原理。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是宏观经济学中的GDP概念？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释文学中的‘意识流’手法。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "对比巴洛克音乐和古典主义音乐的特征。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是社会学中的社会分层理论？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述心理学中的‘自我实现’概念。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是化学中的氧化还原反应？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释教育学中的‘建构主义学习理论’。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是语言学中的‘语素’？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "对比现实主义文学和浪漫主义文学的区别。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述物理学中的‘熵增原理’？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是克雅氏病？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述一下期权的内在价值与时间价值",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "量子纠缠和量子退相干的区别",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "分析《红楼梦》中林黛玉的人物形象",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是区块链的共识机制",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "描述一下心肌梗死的病理过程",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "比较凯恩斯主义和货币主义的核心观点",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是超文本传输协议",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述巴洛克艺术与洛可可艺术的风格差异",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是用户画像",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "描述一下科举制度的发展历程",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是深度学习中的卷积神经网络",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述一下有氧运动和无氧运动的区别",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是汇率决定理论",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "描述一下光合作用的过程",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "比较现实主义和浪漫主义文学流派的特点",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是分布式账本技术",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述一下细胞凋亡与细胞坏死的区别",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是SWOT分析",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "描述一下丝绸之路的历史意义",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是云计算中的IaaS、PaaS和SaaS",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述一下印象派和后印象派的艺术特点",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是货币政策的三大工具",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "描述一下TCP/IP协议栈的层次结构",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述一下光合作用和细胞呼吸的区别。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "分析《蒙娜丽莎》的艺术风格特点。",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是巴氏杀菌法？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述SWOT分析法的主要内容",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是区块链技术",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "比较巴洛克艺术和洛可可艺术的风格差异",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是边际效用递减规律",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "分析诺曼底登陆的历史意义",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "什么是CRISPR-Cas9基因编辑技术",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "解释什么是波特五力模型",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "比较印象派和后印象派的代表画家",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "分析鸦片战争对中国社会的影响",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "简述区块链的核心技术",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "凯恩斯主义和货币主义的区别",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "sadad",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "阿达嘎嘎的",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "fhdslkjfhsdjklfhsakj",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "啊啊啊",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "i爱更深刻",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天天气怎么样？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我订一张明天去上海的机票",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这道数学题怎么做？",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "啊123哈#$",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "中2国，我.爱你",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "哈哈",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "3.1415926",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天天气好热",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "你叫什么名字",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "1+1等于几",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "明天会下雨吗",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "再见",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请帮我打开灯",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这道题怎么做",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我想吃苹果",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我的手机没电了",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "现在几点了",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "谢谢",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我查一下资料",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这不是我的错",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我想去看电影",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个颜色不好看",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我需要帮助",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个问题很难",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我喜欢唱歌",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "请把书递给我",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天是星期几",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我饿了",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "sda123!@#",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "阿阿阿阿",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "123456",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "哈789",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "!@#$%^",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "中中国国",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "abcdefg",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "啊啊啊哈",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "123abc",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "测试测试测试",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "1234567890",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "!@#$%^&*()",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我我我我我",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "aabbcc",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "中文测试中文",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "123!@#abc",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "啊哈啊哈啊哈",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天天气怎么样",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我订一张明天去上海的火车票",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这个单词是什么意思",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "我想知道如何做蛋糕",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这是一个测试文本",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "abc123",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "啊哈",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "#$%^&*",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "无意义的",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "123",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我打开文档",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "abcdef",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "你好啊",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "今天天气如何",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "这是个测试",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "1a2b3c",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "中文字符串",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "随便写的",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "短文本",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "长文本测试一下看看够不够长",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "数字和字母混合",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "特殊符号!@#",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "重复字符aaa",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "无序汉字啊哈呢",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "一意义",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "a1b2c3d4",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "中文混合符号，。，",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我订一张明天去上海的高铁票",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "帮我打开文件",
+    "intent": "out_of_scope"
+  },
+  {
+    "text": "阿大大哈",
+    "intent": "out_of_scope"
+  },
+    {
+    "text": "撒的",
+    "intent": "out_of_scope"
+  },
+    {
+    "text": "嘎嘎",
+    "intent": "out_of_scope"
+  },  {
+    "text": "啊123#$%",
+    "intent": "out_of_scope"
+  }
+]
